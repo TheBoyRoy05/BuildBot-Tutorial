@@ -1,0 +1,5 @@
+**/sandbox/
+**/twistd.log
+**/twistd.pid
+**/*.db
+**/*.sqlite
